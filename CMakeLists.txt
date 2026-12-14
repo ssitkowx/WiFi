@@ -43,4 +43,3 @@ ADD_LIBRARY                (${LibraryName}                    ${ProjectFilesAndF
 TARGET_INCLUDE_DIRECTORIES (${LibraryName} PUBLIC             ${ProjectIncludePath} ${ProjectPathsLists} ${TestPathsLists})
 TARGET_COMPILE_FEATURES    (${LibraryName} PUBLIC cxx_std_17)
 TARGET_LINK_LIBRARIES      (${LibraryName}                    ${PackageTargets})
-
